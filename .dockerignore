@@ -1,0 +1,7 @@
+.venv
+__pycache__
+raw_data
+clean_data
+models
+notebooks
+.git
