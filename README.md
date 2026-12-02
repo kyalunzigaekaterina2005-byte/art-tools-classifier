@@ -43,7 +43,7 @@
 1. Клонируйте репозиторий:
 
    ```bash
-   git clone <ссылка_на_ваш_репозиторий>
+   git clone https://github.com/kyalunzigaekaterina2005-byte/art-tools-classifier
    cd art-tools-classifier
    ```
 
